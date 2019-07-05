@@ -51,9 +51,9 @@ clientId 与 clientSecret 在你的github账号内获取。点击github中settin
 
 ![](https://github.com/nifichina/WechatAlarm/blob/jar/%E5%BE%AE%E4%BF%A1%E9%AA%8C%E8%AF%81.png)
 
-配置js域名，点击保存即可
+配置js域名，点击保存即可(注意不带http)
 
-![](https://github.com/nifichina/WechatAlarm/blob/jar/%E5%BE%AE%E4%BF%A1js.png)
+![](https://github.com/nifichina/WechatAlarm/blob/jar/js%E5%9F%9F%E5%90%8D.png)
 
 配置模板(发送消息需要模板)：点击新增测试模板，复制粘贴一下内容
 
