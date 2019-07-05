@@ -11,7 +11,7 @@
 
 ## 配置application.yml：
 
-### 1：端口配置必须是80端口(或443)
+### 1：端口配置必须是80端口(或443) 微信公众号接口必须以http://或https://开头，分别支持80端口和443端口。
 
 ![端口配置](https://github.com/nifichina/WechatAlarm/blob/jar/%E7%AB%AF%E5%8F%A3.png)
 
